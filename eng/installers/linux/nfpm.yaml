@@ -22,7 +22,7 @@ priority: optional
 maintainer: Allan Ritchie <allan.ritchie@gmail.com>
 vendor: Allan Ritchie
 homepage: https://github.com/aritchie/githubmon
-license: Proprietary
+license: MIT
 description: |
   A dashboard for the repositories you care about on GitHub, GitHub Enterprise and
   Gitea / Forgejo - stars, issues, pull requests and CI status, with notifications.
